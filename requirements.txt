@@ -1,0 +1,5 @@
+# SDK oficial do Model Context Protocol (MCP)
+mcp>=1.2.0
+
+# Opcional: descomente apenas se quiser rodar o modo --llm com a API do Gemini
+# google-genai>=1.0.0
